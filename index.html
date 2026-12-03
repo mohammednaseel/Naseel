@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Portfolio of Mohammed Naseel, Diploma Mechanical Engineering student.">
+  <title>Mohammed Naseel | Mechanical Engineering Student</title>
+  <style>
+    :root{--bg:#080d1b;--panel:rgba(255,255,255,.065);--line:rgba(255,255,255,.13);--text:#f3f6ff;--muted:#aab5ca;--cyan:#65e5f2;--blue:#7d9cff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 10%,#172b50 0,transparent 38%),radial-gradient(ellipse at 90% 35%,#17244b 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}header{position:sticky;top:0;z-index:5;background:rgba(8,13,27,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--cyan)}.links{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}
+    .hero{padding:100px 0 78px;display:grid;grid-template-columns:1.35fr .65fr;gap:38px;align-items:center}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.76rem}.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:1.04;letter-spacing:-3px;margin:15px 0}.hero h1 span{background:linear-gradient(100deg,var(--cyan),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:620px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 18px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-weight:650}.btn.primary{background:linear-gradient(110deg,#58dce9,#819cff);color:#07101d;border:0}.orb-card,.glass{background:var(--panel);border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(18px);box-shadow:0 18px 60px rgba(0,0,0,.18)}.orb-card{padding:28px;text-align:center}.orb{width:150px;height:150px;border-radius:50%;margin:8px auto 20px;display:grid;place-items:center;font-size:3rem;font-weight:800;color:#07101d;background:radial-gradient(circle at 30% 25%,#e2ffff,#65ddeb 42%,#718cff 80%);box-shadow:0 0 55px rgba(101,229,242,.2)}.orb-card p{color:var(--muted);margin:5px 0}.section{padding:30px 0 62px}.section h2{font-size:1.8rem;margin:0 0 8px;letter-spacing:-.5px}.sub{color:var(--muted);margin:0 0 24px}.glass{padding:27px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{padding:21px;border-radius:18px;background:rgba(255,255,255,.045);border:1px solid var(--line)}.tile .symbol{font-size:1.35rem;color:var(--cyan)}.tile h3{margin:8px 0 5px;font-size:1.05rem}.tile p{margin:0;color:var(--muted);font-size:.94rem}.edu{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.tag{display:inline-block;padding:6px 11px;border-radius:99px;border:1px solid var(--line);color:var(--cyan);font-size:.82rem}.project-note{color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}.contact-line{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px;color:var(--cyan)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:72px 0 48px}.orb-card{max-width:360px}.grid{grid-template-columns:1fr 1fr}.links{gap:12px;font-size:.82rem}.hero h1{letter-spacing:-2px}}@media(max-width:480px){.grid{grid-template-columns:1fr}.links a:nth-child(2){display:none}.glass{padding:21px}nav{min-height:62px}}
+  </style>
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="#home">NASEEL<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Interests</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav></header>
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div><div class="eyebrow">Student portfolio · Mechanical engineering</div><h1>Mohammed<br><span>Naseel.</span></h1><p class="lead">Diploma Mechanical Engineering student with an interest in CAD, machine drawing, workshop practice and practical mechanical work.</p><div class="actions"><a class="btn primary" href="#about">Explore my portfolio</a><a class="btn" href="#contact">Get in touch</a></div></div>
+      <aside class="orb-card"><div class="orb">MN</div><h2>Mohammed Naseel</h2><p>Mechanical Engineering</p><span class="tag">Second-year diploma student</span></aside>
+    </section>
+    <section class="section" id="about"><h2>About me</h2><p class="sub">A little introduction</p><div class="glass"><p>I am currently studying in the second year of a Diploma in Mechanical Engineering. I enjoy learning about mechanical systems and developing practical skills. My areas of interest include AutoCAD, machine drawing, mechanical work and workshop practice. I look forward to building my knowledge through projects and hands-on learning.</p></div></section>
+    <section class="section" id="skills"><h2>Interests & learning</h2><p class="sub">Areas I am interested in developing</p><div class="grid">
+      <article class="tile"><div class="symbol">⌘</div><h3>AutoCAD</h3><p>Learning computer-aided design and technical drafting.</p></article>
+      <article class="tile"><div class="symbol">▧</div><h3>Machine drawing</h3><p>Understanding engineering drawings and component details.</p></article>
+      <article class="tile"><div class="symbol">⚙</div><h3>Mechanical work</h3><p>Exploring mechanical systems and how components work.</p></article>
+      <article class="tile"><div class="symbol">⌁</div><h3>Workshop practice</h3><p>Building practical skills through workshop learning.</p></article>
+      <article class="tile"><div class="symbol">◈</div><h3>Engineering basics</h3><p>Strengthening core mechanical engineering knowledge.</p></article>
+      <article class="tile"><div class="symbol">↗</div><h3>Continuous learning</h3><p>Improving through practice, curiosity and new projects.</p></article>
+    </div></section>
+    <section class="section" id="education"><h2>Education</h2><p class="sub">My current academic journey</p><div class="glass edu"><div><span class="tag">Currently studying · Year 2</span><h3>Diploma in Mechanical Engineering</h3><p class="project-note">SSM Polytechnic College (SSMPTC)</p></div><div><p class="project-note">Kerala, India</p></div></div></section>
+    <section class="section" id="projects"><h2>Projects & work</h2><p class="sub">A space for work I create and learn from</p><div class="glass"><p class="project-note">This section will grow as I add my CAD drawings, machine drawing assignments, workshop activities and mechanical projects.</p></div></section>
+    <section class="section" id="contact"><h2>Contact</h2><p class="sub">Connect with me</p><div class="glass"><p>Thanks for visiting my student portfolio.</p><div class="contact-line"><a href="https://github.com/mohammednaseel" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Mohammed Naseel. Built with curiosity and a love for engineering.</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
